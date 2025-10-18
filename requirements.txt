@@ -1,0 +1,10 @@
+torch>=1.12
+torchvision
+opencv-python
+numpy
+pillow
+matplotlib
+scipy
+scikit-learn
+facenet-pytorch
+tqdm
